@@ -33,16 +33,19 @@ Harness-oriented engineering exploration for agent systems and controlled execut
 
 ## GitHub Stats
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://ghrs.vercel.app/api?username=kregonia&show_icons=true&hide_border=true" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="https://ghrs.vercel.app/api/top-langs/?username=kregonia&layout=compact&hide_border=true&card_width=500" width="100%" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img
+    src="https://ghrs.vercel.app/api?username=kregonia&show_icons=true&hide_border=true"
+    width="100%"
+  />
+</p>
+
+<p>
+  <img
+    src="https://ghrs.vercel.app/api/top-langs/?username=kregonia&layout=compact&hide_border=true&card_width=1000"
+    width="100%"
+  />
+</p>
 
 
 ## Contact
