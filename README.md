@@ -15,6 +15,10 @@
 
 ## Featured Projects
 
+### [babry](https://github.com/kregonia/babry)
+A smart screenshot tool for Linux Wayland environment written by rust.
+
+
 ### [brander_mixer](https://github.com/kregonia/brander_mixer)
 Distributed task orchestration prototype with controller/worker model, scheduling, and fault-tolerant execution flow.
 
