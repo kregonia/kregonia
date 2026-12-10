@@ -122,17 +122,32 @@ const THEMES = {
     biliAccentSoft: "#FFE3EE",
     biliOnAccent: "#FFFFFF",
     watermarkOp: "0.08",
-    babryBgStart: "#0E131E",
-    babryBgEnd: "#161D2E",
-    babryBorder: "#2E3A54",
-    babryText: "#F2F5FC",
-    babryMuted: "#AEB9CF",
-    babryEyebrow: "#FFB5D2",
-    babryAccent1: "#93CCFF",
-    babryAccent2: "#86E5BC",
-    babryPillBg: "rgba(147,204,255,0.16)",
-    babryPillBorder: "rgba(147,204,255,0.38)",
-    babryPillText: "#D8EEFF",
+    babryBgStart: "#E9F4FF",
+    babryBgEnd: "#FFF0F7",
+    babryBorder: "#D6DFEE",
+    babryText: "#181C26",
+    babryMuted: "#4F586B",
+    babryEyebrow: "#C95B86",
+    babryAccent1: "#357CC2",
+    babryAccent2: "#2B8A67",
+    babryPillBg: "#FFFFFF",
+    babryPillBorder: "#D6DFEE",
+    babryPillText: "#0E3254",
+    babryStarBg: "#D6F5E6",
+    babryStarBorder: "#A8E5C8",
+    babryStarText: "#0B3826",
+    babryScreenBg: "#FFFFFF",
+    babryScreenBorder: "#D6DFEE",
+    babryBarBg: "#EEF4FC",
+    babryWinBg: "#F7FAFF",
+    babryWinBorder: "#DCE5F3",
+    babryCodeInk: "#3D4D68",
+    babryCodeKw: "#C95B86",
+    babryCodeFn: "#2E7AC4",
+    babryCodeStr: "#2B8A67",
+    babryCodeCom: "#7B8599",
+    babryCtaBg: "#357CC2",
+    babryCtaInk: "#FFFFFF",
     blogCardStart: "#FFE9F2",
     blogCardEnd: "#F4F8FF",
     postRowBg: "#FFFFFF",
@@ -207,6 +222,21 @@ const THEMES = {
     babryPillBg: "rgba(147,204,255,0.16)",
     babryPillBorder: "rgba(147,204,255,0.36)",
     babryPillText: "#D8EEFF",
+    babryStarBg: "rgba(134,229,188,0.16)",
+    babryStarBorder: "rgba(134,229,188,0.38)",
+    babryStarText: "#B5F5D9",
+    babryScreenBg: "#0A0E17",
+    babryScreenBorder: "#28334C",
+    babryBarBg: "#131A2A",
+    babryWinBg: "#141C2C",
+    babryWinBorder: "#24304A",
+    babryCodeInk: "#C0CDE4",
+    babryCodeKw: "#FFB5D2",
+    babryCodeFn: "#93CCFF",
+    babryCodeStr: "#86E5BC",
+    babryCodeCom: "#6F80A2",
+    babryCtaBg: "#93CCFF",
+    babryCtaInk: "#072B4A",
     blogCardStart: "#2C1927",
     blogCardEnd: "#161E2E",
     postRowBg: "#171D2B",
@@ -699,13 +729,13 @@ function renderBabryCardSvg(data, t) {
       <stop offset="100%" stop-color="${t.babryBgEnd}"/>
     </linearGradient>
     <linearGradient id="babryAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#93CCFF"/>
-      <stop offset="100%" stop-color="#FFB5D2"/>
+      <stop offset="0%" stop-color="${t.babryAccent1}"/>
+      <stop offset="100%" stop-color="${t.secondary}"/>
     </linearGradient>
     <radialGradient id="babryGlow" cx="85%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#93CCFF" stop-opacity="0.26"/>
-      <stop offset="55%" stop-color="#FFB5D2" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#86E5BC" stop-opacity="0"/>
+      <stop offset="0%" stop-color="${t.glow1}" stop-opacity="${t.name === "dark" ? "0.26" : "0.35"}"/>
+      <stop offset="55%" stop-color="${t.glow2}" stop-opacity="${t.name === "dark" ? "0.16" : "0.28"}"/>
+      <stop offset="100%" stop-color="${t.glow3}" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -721,53 +751,53 @@ function renderBabryCardSvg(data, t) {
       <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="${t.babryPillText}">${esc(data.babry.version)}</text>
     </g>
     <g transform="translate(348, 18)">
-      <rect width="68" height="24" rx="12" fill="rgba(134,229,188,0.16)" stroke="rgba(134,229,188,0.38)" stroke-width="1"/>
-      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="#B5F5D9">★ ${esc(data.babry.stars)}</text>
+      <rect width="68" height="24" rx="12" fill="${t.babryStarBg}" stroke="${t.babryStarBorder}" stroke-width="1"/>
+      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="${t.babryStarText}">★ ${esc(data.babry.stars)}</text>
     </g>
 
     <!-- Title & Tagline -->
-    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="#86E5BC">.</tspan></text>
+    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="${t.babryAccent2}">.</tspan></text>
     <text x="128" y="74" font-family="${FONT_SANS}" font-size="14" font-weight="600" fill="${t.babryMuted}">让截图，懂得你想截什么</text>
 
-    <!-- Stylized Miniature CV Detection Preview -->
+    <!-- Stylized Miniature CV Detection Preview (Light & Dark Adaptive) -->
     <g transform="translate(26, 94)">
-      <rect width="390" height="128" rx="16" fill="#0A0E17" stroke="#28334C" stroke-width="1"/>
+      <rect width="390" height="128" rx="16" fill="${t.babryScreenBg}" stroke="${t.babryScreenBorder}" stroke-width="1"/>
       <!-- Mini top bar -->
-      <rect x="1" y="1" width="388" height="22" rx="15" fill="#131A2A"/>
-      <circle cx="15" cy="12" r="3.2" fill="#FFB5D2"/>
-      <circle cx="26" cy="12" r="3.2" fill="#86E5BC"/>
-      <circle cx="37" cy="12" r="3.2" fill="#93CCFF"/>
-      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="#99A8C6">niri · babry CV 区域检测中</text>
+      <rect x="1" y="1" width="388" height="22" rx="15" fill="${t.babryBarBg}"/>
+      <circle cx="15" cy="12" r="3.2" fill="#F294B9"/>
+      <circle cx="26" cy="12" r="3.2" fill="#5CCBA0"/>
+      <circle cx="37" cy="12" r="3.2" fill="#6CB4F2"/>
+      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="${t.babryMuted}">niri · babry CV 区域检测中</text>
 
       <!-- Left mock sidebar window -->
-      <rect x="12" y="34" width="102" height="82" rx="8" fill="#141C2C" stroke="#24304A" stroke-width="1"/>
-      <rect x="22" y="46" width="60" height="6" rx="3" fill="#2A3856"/>
-      <rect x="22" y="59" width="78" height="6" rx="3" fill="#212E48"/>
-      <rect x="22" y="72" width="52" height="6" rx="3" fill="#212E48"/>
-      <rect x="22" y="85" width="70" height="6" rx="3" fill="#212E48"/>
+      <rect x="12" y="34" width="102" height="82" rx="8" fill="${t.babryWinBg}" stroke="${t.babryWinBorder}" stroke-width="1"/>
+      <rect x="22" y="46" width="60" height="6" rx="3" fill="${t.outlineVariant}" opacity="0.7"/>
+      <rect x="22" y="59" width="78" height="6" rx="3" fill="${t.outlineVariant}" opacity="0.5"/>
+      <rect x="22" y="72" width="52" height="6" rx="3" fill="${t.outlineVariant}" opacity="0.5"/>
+      <rect x="22" y="85" width="70" height="6" rx="3" fill="${t.outlineVariant}" opacity="0.5"/>
 
       <!-- Right mock code window with snapped selection frame -->
-      <rect x="126" y="34" width="252" height="82" rx="8" fill="#131B2A" stroke="#24304A" stroke-width="1"/>
-      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="#93CCFF"><tspan fill="#FFB5D2">fn</tspan> detect_regions(frame) {</text>
-      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="#C0CDE4">  sobel(gray) + color_diff(<tspan fill="#86E5BC">0.18</tspan>)</text>
-      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="#C0CDE4">  layout::merge(edges, blocks)</text>
-      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="#6F80A2">  // hover → snap → annotate</text>
+      <rect x="126" y="34" width="252" height="82" rx="8" fill="${t.babryWinBg}" stroke="${t.babryWinBorder}" stroke-width="1"/>
+      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="${t.babryCodeFn}"><tspan fill="${t.babryCodeKw}">fn</tspan> detect_regions(frame) {</text>
+      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="${t.babryCodeInk}">  sobel(gray) + color_diff(<tspan fill="${t.babryCodeStr}">0.18</tspan>)</text>
+      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="${t.babryCodeInk}">  layout::merge(edges, blocks)</text>
+      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="${t.babryCodeCom}">  // hover → snap → annotate</text>
 
       <!-- Active CV Snap Bounding Box -->
-      <rect x="122" y="31" width="259" height="87" rx="9" fill="rgba(147,204,255,0.08)" stroke="url(#babryAccent)" stroke-width="1.8"/>
-      <rect x="268" y="22" width="104" height="17" rx="6" fill="#86E5BC"/>
-      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="#063824">842 × 196 · 已吸附</text>
-      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="#93CCFF" stroke-width="1.5"/>
-      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="#FFB5D2" stroke-width="1.5"/>
-      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="#93CCFF" stroke-width="1.5"/>
-      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="#FFB5D2" stroke-width="1.5"/>
+      <rect x="122" y="31" width="259" height="87" rx="9" fill="${t.name === "dark" ? "rgba(147,204,255,0.08)" : "rgba(53,124,194,0.06)"}" stroke="url(#babryAccent)" stroke-width="1.8"/>
+      <rect x="268" y="22" width="104" height="17" rx="6" fill="${t.babryAccent2}"/>
+      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="${t.onTertiary}">842 × 196 · 已吸附</text>
+      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="${t.babryAccent1}" stroke-width="1.5"/>
+      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="${t.secondary}" stroke-width="1.5"/>
+      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="${t.babryAccent1}" stroke-width="1.5"/>
+      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="${t.secondary}" stroke-width="1.5"/>
     </g>
 
     <!-- Bottom Specs + CTA -->
     <text x="26" y="253" font-family="${FONT_MONO}" font-size="11.5" font-weight="500" fill="${t.babryMuted}">Rust · Wayland / X11 · 66ms · 23MB</text>
     <g transform="translate(292, 234)">
-      <rect width="124" height="32" rx="16" fill="#93CCFF"/>
-      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#072B4A">前往官网 ↗</text>
+      <rect width="124" height="32" rx="16" fill="${t.babryCtaBg}"/>
+      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${t.babryCtaInk}">前往官网 ↗</text>
     </g>
   </g>
 
