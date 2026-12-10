@@ -417,8 +417,8 @@ function renderHeroSvg(data, t) {
       chipX += c.w + 8;
       return `
     <g transform="translate(${x}, 238)">
-      <rect width="${c.w}" height="30" rx="9" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
-      <circle cx="15" cy="15" r="4.2" fill="${c.dot}"/>
+      <rect width="${c.w}" height="30" rx="15" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1"/>
+      <circle cx="15" cy="15" r="4" fill="${c.dot}"/>
       <text x="26" y="19.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="500" fill="${t.onSurface}">${esc(c.label)}</text>
     </g>`;
     })
@@ -454,8 +454,17 @@ function renderHeroSvg(data, t) {
       <stop offset="0%" stop-color="${t.glow2}" stop-opacity="${t.glow2Op}"/>
       <stop offset="100%" stop-color="${t.glow2}" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="glassFill" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.14" : "0.86"}"/>
+      <stop offset="100%" stop-color="${t.name === "dark" ? "#251F16" : "#FFF8F3"}" stop-opacity="${t.name === "dark" ? "0.68" : "0.52"}"/>
+    </linearGradient>
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.42" : "0.95"}"/>
+      <stop offset="50%" stop-color="${t.outlineVariant}" stop-opacity="${t.name === "dark" ? "0.35" : "0.55"}"/>
+      <stop offset="100%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.18" : "0.75"}"/>
+    </linearGradient>
     <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="${t.shadowColor}" flood-opacity="${t.shadowOp}"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="${t.shadowColor}" flood-opacity="${t.shadowOp}"/>
     </filter>
   </defs>
 
@@ -464,14 +473,14 @@ function renderHeroSvg(data, t) {
     <rect width="${W}" height="${H}" fill="url(#glowLeft)"/>
     <rect width="${W}" height="${H}" fill="url(#glowRight)"/>
 
-    <!-- Brand mark + status pill -->
+    <!-- Brand mark + Liquid Glass status pill -->
     <g transform="translate(44, 34)">
-      <rect width="30" height="30" rx="9" fill="url(#brandGrad)"/>
-      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${t.onPrimary}">k/</text>
+      <rect width="30" height="30" rx="15" fill="url(#brandGrad)"/>
+      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13" font-weight="700" fill="${t.onPrimary}">k/</text>
       <text x="40" y="20.5" font-family="${FONT_SANS}" font-size="16" font-weight="700" fill="${t.onSurface}" letter-spacing="-0.3">kregonia</text>
 
       <g transform="translate(126, 1)">
-        <rect width="188" height="28" rx="14" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
+        <rect width="188" height="28" rx="14" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1"/>
         <circle cx="16" cy="14" r="4" fill="#22C55E"/>
         <circle cx="16" cy="14" r="7" fill="#22C55E" opacity="0.22"/>
         <text x="29" y="18.2" font-family="${FONT_SANS}" font-size="12" font-weight="500" fill="${t.onSurfaceVariant}">百度 · 软件工程师 · 北京</text>
@@ -493,14 +502,14 @@ function renderHeroSvg(data, t) {
     <!-- M3 Filter Chips -->
     ${chipSvg}
 
-    <!-- Bottom Action Pills (M3 Filled + Tonal) -->
+    <!-- Bottom Action Pills (M3 Filled + Apple Liquid Glass Capsule) -->
     <g transform="translate(44, 286)">
       <rect width="178" height="38" rx="19" fill="${t.primary}"/>
       <text x="89" y="23.5" text-anchor="middle" font-family="${FONT_SANS}" font-size="13.5" font-weight="600" fill="${t.onPrimary}">访问个人官网 ↗</text>
 
-      <g transform="translate(190, 0)">
-        <rect width="174" height="38" rx="19" fill="${t.secondaryContainer}"/>
-        <text x="87" y="23.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="12.5" font-weight="600" fill="${t.onSecondaryContainer}">www.kregonia.shop</text>
+      <g transform="translate(190, 0)" filter="url(#cardShadow)">
+        <rect width="174" height="38" rx="19" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1"/>
+        <text x="87" y="23.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="12.5" font-weight="600" fill="${t.onSurface}">www.kregonia.shop</text>
       </g>
     </g>
 
@@ -512,32 +521,32 @@ function renderHeroSvg(data, t) {
       <path d="${avatarCookie}" fill="none" stroke="${t.surfaceLowest}" stroke-width="3.5" opacity="0.9"/>
     </g>
 
-    <!-- Floating Glass Pill 1: Baidu -->
+    <!-- Floating Liquid Glass Pill 1: Baidu -->
     <g transform="translate(556, 56)" filter="url(#cardShadow)">
-      <rect width="154" height="48" rx="15" fill="${t.glassBg}" stroke="${t.glassStroke}" stroke-width="1"/>
-      <rect x="9" y="9" width="30" height="30" rx="9" fill="${t.primaryContainer}"/>
+      <rect width="158" height="48" rx="24" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.1"/>
+      <circle cx="24" cy="24" r="15" fill="${t.primaryContainer}"/>
       <!-- Briefcase vector icon -->
       <path d="M18 19h12a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 30 29H18a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 18 19zm3-2.5h6V19h-6v-2.5z" fill="none" stroke="${t.onPrimaryContainer}" stroke-width="1.6" stroke-linejoin="round"/>
-      <text x="47" y="22.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${t.onSurface}">Baidu</text>
-      <text x="47" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">Software Engineer</text>
+      <text x="48" y="22.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${t.onSurface}">Baidu</text>
+      <text x="48" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">Software Engineer</text>
     </g>
 
-    <!-- Floating Glass Pill 2: Babry Stars -->
+    <!-- Floating Liquid Glass Pill 2: Babry Stars -->
     <g transform="translate(724, 240)" filter="url(#cardShadow)">
-      <rect width="146" height="48" rx="15" fill="${t.glassBg}" stroke="${t.glassStroke}" stroke-width="1"/>
-      <rect x="9" y="9" width="30" height="30" rx="9" fill="${t.starBg}"/>
+      <rect width="148" height="48" rx="24" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.1"/>
+      <circle cx="24" cy="24" r="15" fill="${t.starBg}"/>
       <path d="M24 16.5l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7z" fill="${t.starFg}"/>
-      <text x="47" y="22.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${t.onSurface}">${esc(data.github.babryStars)} Stars</text>
-      <text x="47" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">babry · ${esc(data.github.babryLanguage)}</text>
+      <text x="48" y="22.5" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="${t.onSurface}">${esc(data.github.babryStars)} Stars</text>
+      <text x="48" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">babry · ${esc(data.github.babryLanguage)}</text>
     </g>
 
-    <!-- Floating Glass Pill 3: Bilibili -->
+    <!-- Floating Liquid Glass Pill 3: Bilibili -->
     <g transform="translate(548, 258)" filter="url(#cardShadow)">
-      <rect width="154" height="48" rx="15" fill="${t.glassBg}" stroke="${t.glassStroke}" stroke-width="1"/>
-      <rect x="9" y="9" width="30" height="30" rx="9" fill="${t.biliIconBg}"/>
+      <rect width="158" height="48" rx="24" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.1"/>
+      <circle cx="24" cy="24" r="15" fill="${t.biliIconBg}"/>
       <polygon points="21,18.5 29.5,24 21,29.5" fill="${t.biliIconFg}"/>
-      <text x="47" y="22.5" font-family="${FONT_SANS}" font-size="12" font-weight="700" fill="${t.onSurface}">个人视频创作者</text>
-      <text x="47" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">bilibili · LV${esc(data.bilibili.level)}</text>
+      <text x="48" y="22.5" font-family="${FONT_SANS}" font-size="12" font-weight="700" fill="${t.onSurface}">个人视频创作者</text>
+      <text x="48" y="36.5" font-family="${FONT_SANS}" font-size="10.5" fill="${t.onSurfaceVariant}">bilibili · LV${esc(data.bilibili.level)}</text>
     </g>
   </g>
 
