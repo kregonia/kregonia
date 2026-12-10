@@ -68,111 +68,123 @@ const FALLBACK_DATA = {
 const THEMES = {
   light: {
     name: "light",
-    primary: "#4355B9",
+    // Official Material Web (material-components/material-web) M3 SchemeContent Warm Sandstone & Honey Amber
+    primary: "#7F5700",
     onPrimary: "#FFFFFF",
-    primaryContainer: "#DEE0FF",
-    onPrimaryContainer: "#00105C",
-    secondary: "#5B5D72",
-    secondaryContainer: "#E0E1F9",
-    onSecondaryContainer: "#181A2C",
-    tertiary: "#8B4A72",
-    tertiaryContainer: "#FFD8EC",
-    onTertiaryContainer: "#3A0729",
-    surface: "#FBF8FF",
+    primaryContainer: "#FFDEA6",
+    onPrimaryContainer: "#281900",
+    secondary: "#705B3C",
+    secondaryContainer: "#F8E0BE",
+    onSecondaryContainer: "#271904",
+    tertiary: "#4E6629",
+    onTertiary: "#FFFFFF",
+    tertiaryContainer: "#CFEAA0",
+    onTertiaryContainer: "#131F00",
+    surface: "#FFF8F3",
     surfaceLowest: "#FFFFFF",
-    surfaceLow: "#F5F2FA",
-    surfaceDefault: "#EFEDF4",
-    surfaceHigh: "#E9E7EF",
-    onSurface: "#1B1B21",
-    onSurfaceVariant: "#46464F",
-    outline: "#767680",
-    outlineVariant: "#D5D4DF",
-    glassBg: "rgba(255,255,255,0.88)",
-    glassStroke: "rgba(198,197,208,0.65)",
-    glow1: "#4355B9",
-    glow1Op: "0.18",
-    glow2: "#8B4A72",
-    glow2Op: "0.14",
+    surfaceLow: "#FEF2E4",
+    surfaceDefault: "#F8ECDE",
+    surfaceHigh: "#F3E6D8",
+    onSurface: "#201B12",
+    onSurfaceVariant: "#504534",
+    outline: "#837562",
+    outlineVariant: "#D5C4AE",
+    glassBg: "rgba(255,255,255,0.90)",
+    glassStroke: "rgba(213,196,174,0.85)",
+    glow1: "#F7B337",
+    glow1Op: "0.22",
+    glow2: "#B6CA54",
+    glow2Op: "0.18",
+    titleGradEnd: "#4E6629",
     chipBg: "#FFFFFF",
-    chipBorder: "#D2D1DC",
-    starBg: "#FFE9A8",
-    starFg: "#5B4300",
-    biliIconBg: "#FFD9E4",
-    biliIconFg: "#C2185B",
-    biliCardStart: "#FFF2F6",
-    biliCardEnd: "#FBF8FF",
-    biliAccent: "#E2557F",
-    biliAccentSoft: "#FFE3EC",
+    chipBorder: "#D5C4AE",
+    starBg: "#FFDEA6",
+    starFg: "#442D00",
+    biliIconBg: "#FFD9E2",
+    biliIconFg: "#3E001D",
+    biliCardStart: "#FFE4EC",
+    biliCardEnd: "#FFF6F0",
+    biliAccent: "#A63A5C",
+    biliAccentSoft: "#FFD9E2",
     biliOnAccent: "#FFFFFF",
-    watermarkOp: "0.06",
-    babryBgStart: "#101223",
-    babryBgEnd: "#171A32",
-    babryBorder: "#2D3154",
-    babryText: "#F3F4FF",
-    babryMuted: "#B7BCD9",
-    babryPillBg: "rgba(124,92,255,0.22)",
-    babryPillBorder: "rgba(167,145,255,0.42)",
-    babryPillText: "#DCD3FF",
-    blogCardStart: "#F3F1FC",
-    blogCardEnd: "#FBF8FF",
+    watermarkOp: "0.07",
+    babryBgStart: "#0F1416",
+    babryBgEnd: "#171E21",
+    babryBorder: "#2E3A3F",
+    babryText: "#EFF5F6",
+    babryMuted: "#AEBDC2",
+    babryEyebrow: "#7CD3F5",
+    babryAccent1: "#7CD3F5",
+    babryAccent2: "#F6BE48",
+    babryPillBg: "rgba(124,211,245,0.16)",
+    babryPillBorder: "rgba(124,211,245,0.38)",
+    babryPillText: "#B8EAFF",
+    blogCardStart: "#F8ECDE",
+    blogCardEnd: "#FFF8F3",
     postRowBg: "#FFFFFF",
-    postRowBorder: "#E2E0EC",
-    shadowColor: "#141838",
+    postRowBorder: "#E4D8CB",
+    shadowColor: "#201B12",
     shadowOp: "0.08",
   },
   dark: {
     name: "dark",
-    primary: "#BAC3FF",
-    onPrimary: "#08218A",
-    primaryContainer: "#293CA0",
-    onPrimaryContainer: "#DEE0FF",
-    secondary: "#C4C5DD",
-    secondaryContainer: "#35384B",
-    onSecondaryContainer: "#E0E1F9",
-    tertiary: "#FFAFD9",
-    tertiaryContainer: "#6F3359",
-    onTertiaryContainer: "#FFD8EC",
-    surface: "#121318",
-    surfaceLowest: "#0D0E13",
-    surfaceLow: "#1B1B21",
-    surfaceDefault: "#1F1F26",
-    surfaceHigh: "#292A32",
-    onSurface: "#E8E6EE",
-    onSurfaceVariant: "#B8B7C4",
-    outline: "#90909A",
-    outlineVariant: "#383946",
-    glassBg: "rgba(31,31,38,0.88)",
-    glassStroke: "rgba(118,118,128,0.38)",
-    glow1: "#BAC3FF",
+    // Official Material Web Dark M3 SchemeContent Warm Espresso & Soft Gold
+    primary: "#FFD28D",
+    onPrimary: "#432C00",
+    primaryContainer: "#5F4000",
+    onPrimaryContainer: "#FFDEA6",
+    secondary: "#E6C188",
+    secondaryContainer: "#543B0F",
+    onSecondaryContainer: "#F5CF95",
+    tertiary: "#CEE36A",
+    onTertiary: "#2C3400",
+    tertiaryContainer: "#384D14",
+    onTertiaryContainer: "#CFEAA0",
+    surface: "#18130B",
+    surfaceLowest: "#120D06",
+    surfaceLow: "#201B12",
+    surfaceDefault: "#251F16",
+    surfaceHigh: "#2F2920",
+    onSurface: "#EDE1D3",
+    onSurfaceVariant: "#D5C4AE",
+    outline: "#9D8F7B",
+    outlineVariant: "#504534",
+    glassBg: "rgba(37,31,22,0.90)",
+    glassStroke: "rgba(157,143,123,0.34)",
+    glow1: "#FFBA3E",
     glow1Op: "0.14",
-    glow2: "#FFAFD9",
-    glow2Op: "0.11",
-    chipBg: "#1F1F26",
-    chipBorder: "#3A3B48",
-    starBg: "#493B10",
-    starFg: "#FFE082",
-    biliIconBg: "#572139",
-    biliIconFg: "#FF9EBB",
-    biliCardStart: "#231720",
-    biliCardEnd: "#171720",
-    biliAccent: "#FF85A9",
-    biliAccentSoft: "#3E1F2E",
-    biliOnAccent: "#2A0716",
-    watermarkOp: "0.08",
-    babryBgStart: "#0D0F1B",
-    babryBgEnd: "#15182B",
-    babryBorder: "#2E3356",
-    babryText: "#F3F4FF",
-    babryMuted: "#AEB4D2",
-    babryPillBg: "rgba(124,92,255,0.22)",
-    babryPillBorder: "rgba(167,145,255,0.38)",
-    babryPillText: "#DFD7FF",
-    blogCardStart: "#1A1B27",
-    blogCardEnd: "#14151E",
-    postRowBg: "#1F202A",
-    postRowBorder: "#323342",
+    glow2: "#CEE36A",
+    glow2Op: "0.10",
+    titleGradEnd: "#CEE36A",
+    chipBg: "#251F16",
+    chipBorder: "#504534",
+    starBg: "#5F4000",
+    starFg: "#FFDEA6",
+    biliIconBg: "#63243B",
+    biliIconFg: "#FFD9E2",
+    biliCardStart: "#2A1B20",
+    biliCardEnd: "#1B1612",
+    biliAccent: "#FFB1C4",
+    biliAccentSoft: "#63243B",
+    biliOnAccent: "#3E001D",
+    watermarkOp: "0.09",
+    babryBgStart: "#0D1315",
+    babryBgEnd: "#151D20",
+    babryBorder: "#2E3A3F",
+    babryText: "#EFF5F6",
+    babryMuted: "#AEBDC2",
+    babryEyebrow: "#7CD3F5",
+    babryAccent1: "#7CD3F5",
+    babryAccent2: "#F6BE48",
+    babryPillBg: "rgba(124,211,245,0.16)",
+    babryPillBorder: "rgba(124,211,245,0.36)",
+    babryPillText: "#B8EAFF",
+    blogCardStart: "#251F16",
+    blogCardEnd: "#1C1710",
+    postRowBg: "#201B12",
+    postRowBorder: "#3B342A",
     shadowColor: "#000000",
-    shadowOp: "0.35",
+    shadowOp: "0.38",
   },
 };
 
@@ -427,12 +439,12 @@ function renderHeroSvg(data, t) {
     </clipPath>
     <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="${t.primary}"/>
-      <stop offset="100%" stop-color="${t.tertiary}"/>
+      <stop offset="100%" stop-color="${t.primary}"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0.4">
       <stop offset="0%" stop-color="${t.primary}"/>
-      <stop offset="65%" stop-color="${t.tertiary}"/>
-      <stop offset="100%" stop-color="#D972A2"/>
+      <stop offset="55%" stop-color="${t.name === "dark" ? "#F5B942" : "#A66C00"}"/>
+      <stop offset="100%" stop-color="${t.titleGradEnd}"/>
     </linearGradient>
     <radialGradient id="glowLeft" cx="18%" cy="15%" r="55%">
       <stop offset="0%" stop-color="${t.glow1}" stop-opacity="${t.glow1Op}"/>
@@ -455,7 +467,7 @@ function renderHeroSvg(data, t) {
     <!-- Brand mark + status pill -->
     <g transform="translate(44, 34)">
       <rect width="30" height="30" rx="9" fill="url(#brandGrad)"/>
-      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${t.name === "dark" ? "#10132E" : "#FFFFFF"}">k/</text>
+      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${t.onPrimary}">k/</text>
       <text x="40" y="20.5" font-family="${FONT_SANS}" font-size="16" font-weight="700" fill="${t.onSurface}" letter-spacing="-0.3">kregonia</text>
 
       <g transform="translate(126, 1)">
@@ -609,7 +621,7 @@ function renderBentoSvg(data, t) {
 
     <rect x="460" y="179" width="182" height="65" rx="18" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
     <rect x="474" y="193" width="36" height="36" rx="11" fill="${t.tertiary}"/>
-    <path d="M482 208l10-5 10 5-10 5-10-5zm3 2.5v5.5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2v-5.5" fill="none" stroke="${t.name === "dark" ? "#2E071F" : "#FFFFFF"}" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M482 208l10-5 10 5-10 5-10-5zm3 2.5v5.5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2v-5.5" fill="none" stroke="${t.onTertiary}" stroke-width="1.6" stroke-linejoin="round"/>
     <text x="520" y="209" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${t.onSurface}">中国石油大学</text>
     <text x="520" y="226" font-family="${FONT_SANS}" font-size="11.5" fill="${t.onSurfaceVariant}">北京 · 毕业生</text>
 
@@ -641,13 +653,13 @@ function renderBabryCardSvg(data, t) {
       <stop offset="100%" stop-color="${t.babryBgEnd}"/>
     </linearGradient>
     <linearGradient id="babryAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7C5CFF"/>
-      <stop offset="100%" stop-color="#28C7FA"/>
+      <stop offset="0%" stop-color="${t.babryAccent1}"/>
+      <stop offset="100%" stop-color="#9EE3DF"/>
     </linearGradient>
     <radialGradient id="babryGlow" cx="85%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.34"/>
-      <stop offset="55%" stop-color="#28C7FA" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#28C7FA" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#006780" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#F6BE48" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#006780" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -656,60 +668,60 @@ function renderBabryCardSvg(data, t) {
     <rect width="${W}" height="${H}" fill="url(#babryGlow)"/>
 
     <!-- Top Eyebrow + Live Pills -->
-    <text x="26" y="36" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="#A99BFF" letter-spacing="0.8">FLAGSHIP · babry.kregonia.shop</text>
+    <text x="26" y="36" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="${t.babryEyebrow}" letter-spacing="0.8">FLAGSHIP · babry.kregonia.shop</text>
 
     <g transform="translate(274, 18)">
       <rect width="68" height="24" rx="12" fill="${t.babryPillBg}" stroke="${t.babryPillBorder}" stroke-width="1"/>
       <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="${t.babryPillText}">${esc(data.babry.version)}</text>
     </g>
     <g transform="translate(348, 18)">
-      <rect width="68" height="24" rx="12" fill="rgba(255,214,102,0.16)" stroke="rgba(255,214,102,0.38)" stroke-width="1"/>
-      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="#FFE082">★ ${esc(data.babry.stars)}</text>
+      <rect width="68" height="24" rx="12" fill="rgba(246,190,72,0.16)" stroke="rgba(246,190,72,0.38)" stroke-width="1"/>
+      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="#FFDEA6">★ ${esc(data.babry.stars)}</text>
     </g>
 
     <!-- Title & Tagline -->
-    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="#28C7FA">.</tspan></text>
+    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="#7CD3F5">.</tspan></text>
     <text x="128" y="74" font-family="${FONT_SANS}" font-size="14" font-weight="600" fill="${t.babryMuted}">让截图，懂得你想截什么</text>
 
     <!-- Stylized Miniature CV Detection Preview -->
     <g transform="translate(26, 94)">
-      <rect width="390" height="128" rx="16" fill="#0A0C16" stroke="#282D4F" stroke-width="1"/>
+      <rect width="390" height="128" rx="16" fill="#0A0F11" stroke="#283439" stroke-width="1"/>
       <!-- Mini top bar -->
-      <rect x="1" y="1" width="388" height="22" rx="15" fill="#121629"/>
-      <circle cx="15" cy="12" r="3.2" fill="#FF5F56"/>
-      <circle cx="26" cy="12" r="3.2" fill="#FFBD2E"/>
-      <circle cx="37" cy="12" r="3.2" fill="#27C93F"/>
-      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="#8C93BA">niri · babry CV 区域检测中</text>
+      <rect x="1" y="1" width="388" height="22" rx="15" fill="#131B1E"/>
+      <circle cx="15" cy="12" r="3.2" fill="#7CD3F5"/>
+      <circle cx="26" cy="12" r="3.2" fill="#9EE3DF"/>
+      <circle cx="37" cy="12" r="3.2" fill="#F6BE48"/>
+      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="#96AAB0">niri · babry CV 区域检测中</text>
 
       <!-- Left mock sidebar window -->
-      <rect x="12" y="34" width="102" height="82" rx="8" fill="#15192E" stroke="#242947" stroke-width="1"/>
-      <rect x="22" y="46" width="60" height="6" rx="3" fill="#2B3258"/>
-      <rect x="22" y="59" width="78" height="6" rx="3" fill="#23284A"/>
-      <rect x="22" y="72" width="52" height="6" rx="3" fill="#23284A"/>
-      <rect x="22" y="85" width="70" height="6" rx="3" fill="#23284A"/>
+      <rect x="12" y="34" width="102" height="82" rx="8" fill="#141C1F" stroke="#243035" stroke-width="1"/>
+      <rect x="22" y="46" width="60" height="6" rx="3" fill="#2A3940"/>
+      <rect x="22" y="59" width="78" height="6" rx="3" fill="#212E34"/>
+      <rect x="22" y="72" width="52" height="6" rx="3" fill="#212E34"/>
+      <rect x="22" y="85" width="70" height="6" rx="3" fill="#212E34"/>
 
       <!-- Right mock code window with snapped selection frame -->
-      <rect x="126" y="34" width="252" height="82" rx="8" fill="#14182D" stroke="#242947" stroke-width="1"/>
-      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="#8BE9FD"><tspan fill="#C792EA">fn</tspan> detect_regions(frame) {</text>
-      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="#AEB7DF">  sobel(gray) + color_diff(<tspan fill="#F78C6C">0.18</tspan>)</text>
-      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="#AEB7DF">  layout::merge(edges, blocks)</text>
-      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="#636D9E">  // hover → snap → annotate</text>
+      <rect x="126" y="34" width="252" height="82" rx="8" fill="#131B1E" stroke="#243035" stroke-width="1"/>
+      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="#7CD3F5"><tspan fill="#FFD28D">fn</tspan> detect_regions(frame) {</text>
+      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="#C0CFD4">  sobel(gray) + color_diff(<tspan fill="#CEE36A">0.18</tspan>)</text>
+      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="#C0CFD4">  layout::merge(edges, blocks)</text>
+      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="#6F8288">  // hover → snap → annotate</text>
 
       <!-- Active CV Snap Bounding Box -->
-      <rect x="122" y="31" width="259" height="87" rx="9" fill="rgba(40,199,250,0.08)" stroke="url(#babryAccent)" stroke-width="1.8"/>
-      <rect x="268" y="22" width="104" height="17" rx="6" fill="url(#babryAccent)"/>
-      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="#081020">842 × 196 · 已吸附</text>
-      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="#7C5CFF" stroke-width="1.5"/>
-      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="#28C7FA" stroke-width="1.5"/>
-      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="#7C5CFF" stroke-width="1.5"/>
-      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="#28C7FA" stroke-width="1.5"/>
+      <rect x="122" y="31" width="259" height="87" rx="9" fill="rgba(124,211,245,0.08)" stroke="url(#babryAccent)" stroke-width="1.8"/>
+      <rect x="268" y="22" width="104" height="17" rx="6" fill="#7CD3F5"/>
+      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="#002A36">842 × 196 · 已吸附</text>
+      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="#7CD3F5" stroke-width="1.5"/>
+      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="#9EE3DF" stroke-width="1.5"/>
+      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="#7CD3F5" stroke-width="1.5"/>
+      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="#9EE3DF" stroke-width="1.5"/>
     </g>
 
     <!-- Bottom Specs + CTA -->
     <text x="26" y="253" font-family="${FONT_MONO}" font-size="11.5" font-weight="500" fill="${t.babryMuted}">Rust · Wayland / X11 · 66ms · 23MB</text>
     <g transform="translate(292, 234)">
-      <rect width="124" height="32" rx="16" fill="url(#babryAccent)"/>
-      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#081020">前往官网 ↗</text>
+      <rect width="124" height="32" rx="16" fill="#7CD3F5"/>
+      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#002A36">前往官网 ↗</text>
     </g>
   </g>
 
