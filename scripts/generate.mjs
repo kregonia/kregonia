@@ -15,7 +15,7 @@ const ROOT = path.resolve(__dirname, "..");
 const ASSETS_DIR = path.join(ROOT, "assets");
 
 const FONT_SANS =
-  "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif";
+  "'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 const FONT_MONO =
   "'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace";
 
@@ -68,123 +68,151 @@ const FALLBACK_DATA = {
 const THEMES = {
   light: {
     name: "light",
-    // Official Material Web (material-components/material-web) M3 SchemeContent Warm Sandstone & Honey Amber
-    primary: "#7F5700",
+    // Sky Blue (浅蓝) + Sakura Blush Pink (浅粉) + Mint Green Accent (绿点缀)
+    primary: "#357CC2",
     onPrimary: "#FFFFFF",
-    primaryContainer: "#FFDEA6",
-    onPrimaryContainer: "#281900",
-    secondary: "#705B3C",
-    secondaryContainer: "#F8E0BE",
-    onSecondaryContainer: "#271904",
-    tertiary: "#4E6629",
+    primaryContainer: "#DCEEFF",
+    onPrimaryContainer: "#0E3254",
+    secondary: "#C95B86",
+    onSecondary: "#FFFFFF",
+    secondaryContainer: "#FFE3EE",
+    onSecondaryContainer: "#4A142B",
+    tertiary: "#2B8A67",
     onTertiary: "#FFFFFF",
-    tertiaryContainer: "#CFEAA0",
-    onTertiaryContainer: "#131F00",
-    surface: "#FFF8F3",
+    tertiaryContainer: "#D6F5E6",
+    onTertiaryContainer: "#0B3826",
+    surface: "#FAFBFD",
     surfaceLowest: "#FFFFFF",
-    surfaceLow: "#FEF2E4",
-    surfaceDefault: "#F8ECDE",
-    surfaceHigh: "#F3E6D8",
-    onSurface: "#201B12",
-    onSurfaceVariant: "#504534",
-    outline: "#837562",
-    outlineVariant: "#D5C4AE",
-    glassBg: "rgba(255,255,255,0.90)",
-    glassStroke: "rgba(213,196,174,0.85)",
-    glow1: "#F7B337",
-    glow1Op: "0.22",
-    glow2: "#B6CA54",
-    glow2Op: "0.18",
-    titleGradEnd: "#4E6629",
+    surfaceLow: "#F4F7FC",
+    surfaceDefault: "#EEF2FA",
+    surfaceHigh: "#E8EEF8",
+    onSurface: "#181C26",
+    onSurfaceVariant: "#4F586B",
+    outline: "#7B8599",
+    outlineVariant: "#D6DFEE",
+    glassBg: "rgba(255,255,255,0.88)",
+    glassStroke: "rgba(214,223,238,0.85)",
+    glow1: "#93CEFF",
+    glow1Op: "0.34",
+    glow2: "#FFB4D4",
+    glow2Op: "0.34",
+    glow3: "#8CE8C0",
+    glow3Op: "0.20",
+    brandGradStart: "#5BA4E6",
+    brandGradEnd: "#E57FA8",
+    titleGradMid: "#7D79CE",
+    titleGradEnd: "#D46290",
+    cookieOuter: "#FFE3EE",
+    cookieInner: "#DCEEFF",
+    focusGradStart: "#E0F1FF",
+    focusGradEnd: "#FFE9F3",
+    focusInk: "#17283D",
+    cityBgStart: "#FFE7F1",
+    cityBgEnd: "#EBF4FF",
+    cityInk: "#4A172E",
     chipBg: "#FFFFFF",
-    chipBorder: "#D5C4AE",
-    starBg: "#FFDEA6",
-    starFg: "#442D00",
-    biliIconBg: "#FFD9E2",
-    biliIconFg: "#3E001D",
-    biliCardStart: "#FFE4EC",
-    biliCardEnd: "#FFF6F0",
-    biliAccent: "#A63A5C",
-    biliAccentSoft: "#FFD9E2",
+    chipBorder: "#D6DFEE",
+    starBg: "#D6F5E6",
+    starFg: "#0B3826",
+    biliIconBg: "#FFE3EE",
+    biliIconFg: "#4A142B",
+    biliCardStart: "#FFE6F0",
+    biliCardEnd: "#F6F9FF",
+    biliAccent: "#C95B86",
+    biliAccentSoft: "#FFE3EE",
     biliOnAccent: "#FFFFFF",
-    watermarkOp: "0.07",
-    babryBgStart: "#0F1416",
-    babryBgEnd: "#171E21",
-    babryBorder: "#2E3A3F",
-    babryText: "#EFF5F6",
-    babryMuted: "#AEBDC2",
-    babryEyebrow: "#7CD3F5",
-    babryAccent1: "#7CD3F5",
-    babryAccent2: "#F6BE48",
-    babryPillBg: "rgba(124,211,245,0.16)",
-    babryPillBorder: "rgba(124,211,245,0.38)",
-    babryPillText: "#B8EAFF",
-    blogCardStart: "#F8ECDE",
-    blogCardEnd: "#FFF8F3",
+    watermarkOp: "0.08",
+    babryBgStart: "#0E131E",
+    babryBgEnd: "#161D2E",
+    babryBorder: "#2E3A54",
+    babryText: "#F2F5FC",
+    babryMuted: "#AEB9CF",
+    babryEyebrow: "#FFB5D2",
+    babryAccent1: "#93CCFF",
+    babryAccent2: "#86E5BC",
+    babryPillBg: "rgba(147,204,255,0.16)",
+    babryPillBorder: "rgba(147,204,255,0.38)",
+    babryPillText: "#D8EEFF",
+    blogCardStart: "#FFE9F2",
+    blogCardEnd: "#F4F8FF",
     postRowBg: "#FFFFFF",
-    postRowBorder: "#E4D8CB",
-    shadowColor: "#201B12",
+    postRowBorder: "#DCE4F2",
+    shadowColor: "#1C2B48",
     shadowOp: "0.08",
   },
   dark: {
     name: "dark",
-    // Official Material Web Dark M3 SchemeContent Warm Espresso & Soft Gold
-    primary: "#FFD28D",
-    onPrimary: "#432C00",
-    primaryContainer: "#5F4000",
-    onPrimaryContainer: "#FFDEA6",
-    secondary: "#E6C188",
-    secondaryContainer: "#543B0F",
-    onSecondaryContainer: "#F5CF95",
-    tertiary: "#CEE36A",
-    onTertiary: "#2C3400",
-    tertiaryContainer: "#384D14",
-    onTertiaryContainer: "#CFEAA0",
-    surface: "#18130B",
-    surfaceLowest: "#120D06",
-    surfaceLow: "#201B12",
-    surfaceDefault: "#251F16",
-    surfaceHigh: "#2F2920",
-    onSurface: "#EDE1D3",
-    onSurfaceVariant: "#D5C4AE",
-    outline: "#9D8F7B",
-    outlineVariant: "#504534",
-    glassBg: "rgba(37,31,22,0.90)",
-    glassStroke: "rgba(157,143,123,0.34)",
-    glow1: "#FFBA3E",
-    glow1Op: "0.14",
-    glow2: "#CEE36A",
-    glow2Op: "0.10",
-    titleGradEnd: "#CEE36A",
-    chipBg: "#251F16",
-    chipBorder: "#504534",
-    starBg: "#5F4000",
-    starFg: "#FFDEA6",
-    biliIconBg: "#63243B",
-    biliIconFg: "#FFD9E2",
-    biliCardStart: "#2A1B20",
-    biliCardEnd: "#1B1612",
-    biliAccent: "#FFB1C4",
-    biliAccentSoft: "#63243B",
-    biliOnAccent: "#3E001D",
+    // Midnight Mist × Pastel Sky Blue, Sakura Pink & Mint Green Accent
+    primary: "#93CCFF",
+    onPrimary: "#072B4A",
+    primaryContainer: "#1B3D5E",
+    onPrimaryContainer: "#D8EEFF",
+    secondary: "#FFB5D2",
+    onSecondary: "#4D112A",
+    secondaryContainer: "#522339",
+    onSecondaryContainer: "#FFE2EE",
+    tertiary: "#86E5BC",
+    onTertiary: "#063824",
+    tertiaryContainer: "#184734",
+    onTertiaryContainer: "#D4F5E5",
+    surface: "#0E121B",
+    surfaceLowest: "#090C13",
+    surfaceLow: "#151A26",
+    surfaceDefault: "#1B2130",
+    surfaceHigh: "#232A3D",
+    onSurface: "#EEF2FA",
+    onSurfaceVariant: "#B4C0D6",
+    outline: "#7F8CA6",
+    outlineVariant: "#2F384F",
+    glassBg: "rgba(27,33,48,0.88)",
+    glassStroke: "rgba(190,212,245,0.22)",
+    glow1: "#93CCFF",
+    glow1Op: "0.17",
+    glow2: "#FFB5D2",
+    glow2Op: "0.16",
+    glow3: "#86E5BC",
+    glow3Op: "0.10",
+    brandGradStart: "#6BB4F5",
+    brandGradEnd: "#F29BC0",
+    titleGradMid: "#C6B8FF",
+    titleGradEnd: "#FFB5D2",
+    cookieOuter: "#522339",
+    cookieInner: "#1B3D5E",
+    focusGradStart: "#193554",
+    focusGradEnd: "#3C1F33",
+    focusInk: "#EAF3FF",
+    cityBgStart: "#3C1E31",
+    cityBgEnd: "#192D45",
+    cityInk: "#FFE6F1",
+    chipBg: "#1B2130",
+    chipBorder: "#2F384F",
+    starBg: "#184734",
+    starFg: "#D4F5E5",
+    biliIconBg: "#522339",
+    biliIconFg: "#FFE2EE",
+    biliCardStart: "#2B1826",
+    biliCardEnd: "#141A28",
+    biliAccent: "#FFB5D2",
+    biliAccentSoft: "#522339",
+    biliOnAccent: "#4D112A",
     watermarkOp: "0.09",
-    babryBgStart: "#0D1315",
-    babryBgEnd: "#151D20",
-    babryBorder: "#2E3A3F",
-    babryText: "#EFF5F6",
-    babryMuted: "#AEBDC2",
-    babryEyebrow: "#7CD3F5",
-    babryAccent1: "#7CD3F5",
-    babryAccent2: "#F6BE48",
-    babryPillBg: "rgba(124,211,245,0.16)",
-    babryPillBorder: "rgba(124,211,245,0.36)",
-    babryPillText: "#B8EAFF",
-    blogCardStart: "#251F16",
-    blogCardEnd: "#1C1710",
-    postRowBg: "#201B12",
-    postRowBorder: "#3B342A",
+    babryBgStart: "#0D121D",
+    babryBgEnd: "#151C2C",
+    babryBorder: "#2E3A54",
+    babryText: "#F2F5FC",
+    babryMuted: "#AEB9CF",
+    babryEyebrow: "#FFB5D2",
+    babryAccent1: "#93CCFF",
+    babryAccent2: "#86E5BC",
+    babryPillBg: "rgba(147,204,255,0.16)",
+    babryPillBorder: "rgba(147,204,255,0.36)",
+    babryPillText: "#D8EEFF",
+    blogCardStart: "#2C1927",
+    blogCardEnd: "#161E2E",
+    postRowBg: "#171D2B",
+    postRowBorder: "#2E374E",
     shadowColor: "#000000",
-    shadowOp: "0.38",
+    shadowOp: "0.40",
   },
 };
 
@@ -438,30 +466,34 @@ function renderHeroSvg(data, t) {
       <path d="${avatarCookie}"/>
     </clipPath>
     <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${t.primary}"/>
-      <stop offset="100%" stop-color="${t.primary}"/>
+      <stop offset="0%" stop-color="${t.brandGradStart}"/>
+      <stop offset="100%" stop-color="${t.brandGradEnd}"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0.4">
       <stop offset="0%" stop-color="${t.primary}"/>
-      <stop offset="55%" stop-color="${t.name === "dark" ? "#F5B942" : "#A66C00"}"/>
+      <stop offset="50%" stop-color="${t.titleGradMid}"/>
       <stop offset="100%" stop-color="${t.titleGradEnd}"/>
     </linearGradient>
-    <radialGradient id="glowLeft" cx="18%" cy="15%" r="55%">
-      <stop offset="0%" stop-color="${t.glow1}" stop-opacity="${t.glow1Op}"/>
-      <stop offset="100%" stop-color="${t.glow1}" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowRight" cx="82%" cy="55%" r="48%">
+    <radialGradient id="glowLeft" cx="16%" cy="84%" r="58%">
       <stop offset="0%" stop-color="${t.glow2}" stop-opacity="${t.glow2Op}"/>
       <stop offset="100%" stop-color="${t.glow2}" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="${t.glow1}" stop-opacity="${t.glow1Op}"/>
+      <stop offset="100%" stop-color="${t.glow1}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="55%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="${t.glow3}" stop-opacity="${t.glow3Op}"/>
+      <stop offset="100%" stop-color="${t.glow3}" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="glassFill" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.14" : "0.86"}"/>
-      <stop offset="100%" stop-color="${t.name === "dark" ? "#251F16" : "#FFF8F3"}" stop-opacity="${t.name === "dark" ? "0.68" : "0.52"}"/>
+      <stop offset="0%" stop-color="${t.name === "dark" ? "#E8F2FF" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.12" : "0.86"}"/>
+      <stop offset="100%" stop-color="${t.name === "dark" ? "#1B2130" : "#F6F9FF"}" stop-opacity="${t.name === "dark" ? "0.68" : "0.52"}"/>
     </linearGradient>
     <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.42" : "0.95"}"/>
-      <stop offset="50%" stop-color="${t.outlineVariant}" stop-opacity="${t.name === "dark" ? "0.35" : "0.55"}"/>
-      <stop offset="100%" stop-color="${t.name === "dark" ? "#FFF6EA" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.18" : "0.75"}"/>
+      <stop offset="0%" stop-color="${t.name === "dark" ? "#EBF5FF" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.40" : "0.96"}"/>
+      <stop offset="50%" stop-color="${t.outlineVariant}" stop-opacity="${t.name === "dark" ? "0.40" : "0.60"}"/>
+      <stop offset="100%" stop-color="${t.name === "dark" ? "#FFE6F2" : "#FFFFFF"}" stop-opacity="${t.name === "dark" ? "0.22" : "0.78"}"/>
     </linearGradient>
     <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="150%">
       <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="${t.shadowColor}" flood-opacity="${t.shadowOp}"/>
@@ -472,17 +504,18 @@ function renderHeroSvg(data, t) {
     <rect width="${W}" height="${H}" fill="${t.surface}"/>
     <rect width="${W}" height="${H}" fill="url(#glowLeft)"/>
     <rect width="${W}" height="${H}" fill="url(#glowRight)"/>
+    <rect width="${W}" height="${H}" fill="url(#glowMint)"/>
 
     <!-- Brand mark + Liquid Glass status pill -->
     <g transform="translate(44, 34)">
       <rect width="30" height="30" rx="15" fill="url(#brandGrad)"/>
-      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13" font-weight="700" fill="${t.onPrimary}">k/</text>
+      <text x="15" y="20" text-anchor="middle" font-family="${FONT_MONO}" font-size="13" font-weight="700" fill="#FFFFFF">k/</text>
       <text x="40" y="20.5" font-family="${FONT_SANS}" font-size="16" font-weight="700" fill="${t.onSurface}" letter-spacing="-0.3">kregonia</text>
 
       <g transform="translate(126, 1)">
         <rect width="188" height="28" rx="14" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1"/>
-        <circle cx="16" cy="14" r="4" fill="#22C55E"/>
-        <circle cx="16" cy="14" r="7" fill="#22C55E" opacity="0.22"/>
+        <circle cx="16" cy="14" r="4" fill="${t.tertiary}"/>
+        <circle cx="16" cy="14" r="7" fill="${t.tertiary}" opacity="0.22"/>
         <text x="29" y="18.2" font-family="${FONT_SANS}" font-size="12" font-weight="500" fill="${t.onSurfaceVariant}">百度 · 软件工程师 · 北京</text>
       </g>
     </g>
@@ -513,9 +546,9 @@ function renderHeroSvg(data, t) {
       </g>
     </g>
 
-    <!-- Right Visual: M3 Expressive Cookie Shapes + Synced Avatar -->
-    <path d="${outerCookie1}" fill="${t.tertiaryContainer}" opacity="${t.name === "dark" ? "0.45" : "0.75"}"/>
-    <path d="${outerCookie2}" fill="${t.primaryContainer}" opacity="${t.name === "dark" ? "0.52" : "0.85"}"/>
+    <!-- Right Visual: M3 Expressive Cookie Shapes (Sakura Pink + Sky Blue) + Synced Avatar -->
+    <path d="${outerCookie1}" fill="${t.cookieOuter}" opacity="${t.name === "dark" ? "0.78" : "0.90"}"/>
+    <path d="${outerCookie2}" fill="${t.cookieInner}" opacity="${t.name === "dark" ? "0.84" : "0.94"}"/>
     <g filter="url(#cardShadow)">
       ${avatarContent}
       <path d="${avatarCookie}" fill="none" stroke="${t.surfaceLowest}" stroke-width="3.5" opacity="0.9"/>
@@ -602,8 +635,12 @@ function renderBentoSvg(data, t) {
     <clipPath id="bentoClip"><rect width="${W}" height="${H}" rx="26"/></clipPath>
     <clipPath id="cityClip"><rect x="656" y="102" width="222" height="142" rx="20"/></clipPath>
     <linearGradient id="focusGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${t.primaryContainer}"/>
-      <stop offset="100%" stop-color="${t.secondaryContainer}"/>
+      <stop offset="0%" stop-color="${t.focusGradStart}"/>
+      <stop offset="100%" stop-color="${t.focusGradEnd}"/>
+    </linearGradient>
+    <linearGradient id="cityGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="${t.cityBgStart}"/>
+      <stop offset="100%" stop-color="${t.cityBgEnd}"/>
     </linearGradient>
   </defs>
 
@@ -611,37 +648,37 @@ function renderBentoSvg(data, t) {
     <rect width="${W}" height="${H}" fill="${t.surface}"/>
 
     <!-- Top Live Stats Strip -->
-    <rect x="22" y="14" width="856" height="72" rx="20" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
+    <rect x="22" y="14" width="856" height="72" rx="22" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
     ${statsSvg}
 
-    <!-- Bento Card 1: FOCUS (Wide Primary Tonal Card) -->
+    <!-- Bento Card 1: FOCUS (Pastel Sky Blue -> Sakura Pink Soft Card) -->
     <rect x="22" y="102" width="424" height="142" rx="20" fill="url(#focusGrad)"/>
-    <text x="44" y="128" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${t.onPrimaryContainer}" opacity="0.72" letter-spacing="1.2">FOCUS · 工程方向</text>
-    <text x="44" y="158" font-family="${FONT_SANS}" font-size="21" font-weight="800" fill="${t.onPrimaryContainer}" letter-spacing="-0.4">从原型，到生产纪律。</text>
-    <text x="44" y="182" font-family="${FONT_SANS}" font-size="12.8" fill="${t.onPrimaryContainer}" opacity="0.88">让分布式任务跑得稳、看得见、可恢复 — 专注 Go 与可靠性工程</text>
+    <text x="44" y="128" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${t.focusInk}" opacity="0.72" letter-spacing="1.2">FOCUS · 工程方向</text>
+    <text x="44" y="158" font-family="${FONT_SANS}" font-size="21" font-weight="800" fill="${t.focusInk}" letter-spacing="-0.4">从原型，到生产纪律。</text>
+    <text x="44" y="182" font-family="${FONT_SANS}" font-size="12.8" fill="${t.focusInk}" opacity="0.86">让分布式任务跑得稳、看得见、可恢复 — 专注 Go 与可靠性工程</text>
     ${focusTagsSvg}
 
-    <!-- Bento Card 2: Work + Alumni (Stacked) -->
+    <!-- Bento Card 2: Work + Alumni (Stacked, with Mint Green Accent) -->
     <rect x="460" y="102" width="182" height="65" rx="18" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
     <rect x="474" y="116" width="36" height="36" rx="11" fill="${t.primary}"/>
     <path d="M486 141v-13h12v13m-9-9h2m4 0h2m-8 4h2m4 0h2" fill="none" stroke="${t.onPrimary}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="520" y="132" font-family="${FONT_SANS}" font-size="14.5" font-weight="700" fill="${t.onSurface}">百度 · Baidu</text>
     <text x="520" y="149" font-family="${FONT_SANS}" font-size="11.5" fill="${t.onSurfaceVariant}">Golang 软件工程师</text>
 
-    <rect x="460" y="179" width="182" height="65" rx="18" fill="${t.surfaceLowest}" stroke="${t.outlineVariant}" stroke-width="1"/>
+    <rect x="460" y="179" width="182" height="65" rx="18" fill="${t.tertiaryContainer}" stroke="${t.outlineVariant}" stroke-width="0.6"/>
     <rect x="474" y="193" width="36" height="36" rx="11" fill="${t.tertiary}"/>
     <path d="M482 208l10-5 10 5-10 5-10-5zm3 2.5v5.5c0 1.8 3.1 3.2 7 3.2s7-1.4 7-3.2v-5.5" fill="none" stroke="${t.onTertiary}" stroke-width="1.6" stroke-linejoin="round"/>
-    <text x="520" y="209" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${t.onSurface}">中国石油大学</text>
-    <text x="520" y="226" font-family="${FONT_SANS}" font-size="11.5" fill="${t.onSurfaceVariant}">北京 · 毕业生</text>
+    <text x="520" y="209" font-family="${FONT_SANS}" font-size="13.5" font-weight="700" fill="${t.onTertiaryContainer}">中国石油大学</text>
+    <text x="520" y="226" font-family="${FONT_SANS}" font-size="11.5" fill="${t.onTertiaryContainer}" opacity="0.82">北京 · 毕业生</text>
 
-    <!-- Bento Card 3: Beijing / Linux Desktop -->
+    <!-- Bento Card 3: Beijing / Linux Desktop (Soft Sakura Pink Card) -->
     <g clip-path="url(#cityClip)">
-      <rect x="656" y="102" width="222" height="142" rx="20" fill="${t.surfaceLow}"/>
-      <text x="870" y="236" text-anchor="end" font-family="${FONT_SANS}" font-size="54" font-weight="800" fill="${t.onSurface}" opacity="${t.watermarkOp}" letter-spacing="-2">Beijing</text>
-      <text x="676" y="128" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${t.onSurfaceVariant}" opacity="0.8" letter-spacing="1.2">BASED IN</text>
-      <text x="676" y="160" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.onSurface}" letter-spacing="-0.4">北京，中国</text>
-      <text x="676" y="186" font-family="${FONT_SANS}" font-size="12.5" fill="${t.onSurfaceVariant}">工位写 Go 分布式服务，</text>
-      <text x="676" y="205" font-family="${FONT_SANS}" font-size="12.5" fill="${t.onSurfaceVariant}">业余折腾 Niri 与 Wayland。</text>
+      <rect x="656" y="102" width="222" height="142" rx="20" fill="url(#cityGrad)"/>
+      <text x="870" y="236" text-anchor="end" font-family="${FONT_SANS}" font-size="54" font-weight="800" fill="${t.cityInk}" opacity="${t.watermarkOp}" letter-spacing="-2">Beijing</text>
+      <text x="676" y="128" font-family="${FONT_MONO}" font-size="10.5" font-weight="700" fill="${t.secondary}" letter-spacing="1.2">BASED IN</text>
+      <text x="676" y="160" font-family="${FONT_SANS}" font-size="22" font-weight="800" fill="${t.cityInk}" letter-spacing="-0.4">北京，中国</text>
+      <text x="676" y="186" font-family="${FONT_SANS}" font-size="12.5" fill="${t.cityInk}" opacity="0.82">工位写 Go 分布式服务，</text>
+      <text x="676" y="205" font-family="${FONT_SANS}" font-size="12.5" fill="${t.cityInk}" opacity="0.82">业余折腾 Niri 与 Wayland。</text>
     </g>
     <rect x="656.5" y="102.5" width="221" height="141" rx="20" fill="none" stroke="${t.outlineVariant}" stroke-width="1"/>
   </g>
@@ -662,13 +699,13 @@ function renderBabryCardSvg(data, t) {
       <stop offset="100%" stop-color="${t.babryBgEnd}"/>
     </linearGradient>
     <linearGradient id="babryAccent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="${t.babryAccent1}"/>
-      <stop offset="100%" stop-color="#9EE3DF"/>
+      <stop offset="0%" stop-color="#93CCFF"/>
+      <stop offset="100%" stop-color="#FFB5D2"/>
     </linearGradient>
     <radialGradient id="babryGlow" cx="85%" cy="15%" r="65%">
-      <stop offset="0%" stop-color="#006780" stop-opacity="0.42"/>
-      <stop offset="55%" stop-color="#F6BE48" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#006780" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#93CCFF" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#FFB5D2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#86E5BC" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
@@ -684,53 +721,53 @@ function renderBabryCardSvg(data, t) {
       <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="${t.babryPillText}">${esc(data.babry.version)}</text>
     </g>
     <g transform="translate(348, 18)">
-      <rect width="68" height="24" rx="12" fill="rgba(246,190,72,0.16)" stroke="rgba(246,190,72,0.38)" stroke-width="1"/>
-      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="#FFDEA6">★ ${esc(data.babry.stars)}</text>
+      <rect width="68" height="24" rx="12" fill="rgba(134,229,188,0.16)" stroke="rgba(134,229,188,0.38)" stroke-width="1"/>
+      <text x="34" y="15.8" text-anchor="middle" font-family="${FONT_SANS}" font-size="11" font-weight="700" fill="#B5F5D9">★ ${esc(data.babry.stars)}</text>
     </g>
 
     <!-- Title & Tagline -->
-    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="#7CD3F5">.</tspan></text>
+    <text x="26" y="76" font-family="${FONT_SANS}" font-size="30" font-weight="800" fill="${t.babryText}" letter-spacing="-0.8">Babry<tspan fill="#86E5BC">.</tspan></text>
     <text x="128" y="74" font-family="${FONT_SANS}" font-size="14" font-weight="600" fill="${t.babryMuted}">让截图，懂得你想截什么</text>
 
     <!-- Stylized Miniature CV Detection Preview -->
     <g transform="translate(26, 94)">
-      <rect width="390" height="128" rx="16" fill="#0A0F11" stroke="#283439" stroke-width="1"/>
+      <rect width="390" height="128" rx="16" fill="#0A0E17" stroke="#28334C" stroke-width="1"/>
       <!-- Mini top bar -->
-      <rect x="1" y="1" width="388" height="22" rx="15" fill="#131B1E"/>
-      <circle cx="15" cy="12" r="3.2" fill="#7CD3F5"/>
-      <circle cx="26" cy="12" r="3.2" fill="#9EE3DF"/>
-      <circle cx="37" cy="12" r="3.2" fill="#F6BE48"/>
-      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="#96AAB0">niri · babry CV 区域检测中</text>
+      <rect x="1" y="1" width="388" height="22" rx="15" fill="#131A2A"/>
+      <circle cx="15" cy="12" r="3.2" fill="#FFB5D2"/>
+      <circle cx="26" cy="12" r="3.2" fill="#86E5BC"/>
+      <circle cx="37" cy="12" r="3.2" fill="#93CCFF"/>
+      <text x="148" y="15.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="9.5" fill="#99A8C6">niri · babry CV 区域检测中</text>
 
       <!-- Left mock sidebar window -->
-      <rect x="12" y="34" width="102" height="82" rx="8" fill="#141C1F" stroke="#243035" stroke-width="1"/>
-      <rect x="22" y="46" width="60" height="6" rx="3" fill="#2A3940"/>
-      <rect x="22" y="59" width="78" height="6" rx="3" fill="#212E34"/>
-      <rect x="22" y="72" width="52" height="6" rx="3" fill="#212E34"/>
-      <rect x="22" y="85" width="70" height="6" rx="3" fill="#212E34"/>
+      <rect x="12" y="34" width="102" height="82" rx="8" fill="#141C2C" stroke="#24304A" stroke-width="1"/>
+      <rect x="22" y="46" width="60" height="6" rx="3" fill="#2A3856"/>
+      <rect x="22" y="59" width="78" height="6" rx="3" fill="#212E48"/>
+      <rect x="22" y="72" width="52" height="6" rx="3" fill="#212E48"/>
+      <rect x="22" y="85" width="70" height="6" rx="3" fill="#212E48"/>
 
       <!-- Right mock code window with snapped selection frame -->
-      <rect x="126" y="34" width="252" height="82" rx="8" fill="#131B1E" stroke="#243035" stroke-width="1"/>
-      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="#7CD3F5"><tspan fill="#FFD28D">fn</tspan> detect_regions(frame) {</text>
-      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="#C0CFD4">  sobel(gray) + color_diff(<tspan fill="#CEE36A">0.18</tspan>)</text>
-      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="#C0CFD4">  layout::merge(edges, blocks)</text>
-      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="#6F8288">  // hover → snap → annotate</text>
+      <rect x="126" y="34" width="252" height="82" rx="8" fill="#131B2A" stroke="#24304A" stroke-width="1"/>
+      <text x="138" y="53" font-family="${FONT_MONO}" font-size="10" fill="#93CCFF"><tspan fill="#FFB5D2">fn</tspan> detect_regions(frame) {</text>
+      <text x="138" y="69" font-family="${FONT_MONO}" font-size="10" fill="#C0CDE4">  sobel(gray) + color_diff(<tspan fill="#86E5BC">0.18</tspan>)</text>
+      <text x="138" y="85" font-family="${FONT_MONO}" font-size="10" fill="#C0CDE4">  layout::merge(edges, blocks)</text>
+      <text x="138" y="101" font-family="${FONT_MONO}" font-size="10" fill="#6F80A2">  // hover → snap → annotate</text>
 
       <!-- Active CV Snap Bounding Box -->
-      <rect x="122" y="31" width="259" height="87" rx="9" fill="rgba(124,211,245,0.08)" stroke="url(#babryAccent)" stroke-width="1.8"/>
-      <rect x="268" y="22" width="104" height="17" rx="6" fill="#7CD3F5"/>
-      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="#002A36">842 × 196 · 已吸附</text>
-      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="#7CD3F5" stroke-width="1.5"/>
-      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="#9EE3DF" stroke-width="1.5"/>
-      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="#7CD3F5" stroke-width="1.5"/>
-      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="#9EE3DF" stroke-width="1.5"/>
+      <rect x="122" y="31" width="259" height="87" rx="9" fill="rgba(147,204,255,0.08)" stroke="url(#babryAccent)" stroke-width="1.8"/>
+      <rect x="268" y="22" width="104" height="17" rx="6" fill="#86E5BC"/>
+      <text x="320" y="33.5" text-anchor="middle" font-family="${FONT_MONO}" font-size="8.8" font-weight="700" fill="#063824">842 × 196 · 已吸附</text>
+      <circle cx="122" cy="31" r="3.5" fill="#FFFFFF" stroke="#93CCFF" stroke-width="1.5"/>
+      <circle cx="381" cy="31" r="3.5" fill="#FFFFFF" stroke="#FFB5D2" stroke-width="1.5"/>
+      <circle cx="122" cy="118" r="3.5" fill="#FFFFFF" stroke="#93CCFF" stroke-width="1.5"/>
+      <circle cx="381" cy="118" r="3.5" fill="#FFFFFF" stroke="#FFB5D2" stroke-width="1.5"/>
     </g>
 
     <!-- Bottom Specs + CTA -->
     <text x="26" y="253" font-family="${FONT_MONO}" font-size="11.5" font-weight="500" fill="${t.babryMuted}">Rust · Wayland / X11 · 66ms · 23MB</text>
     <g transform="translate(292, 234)">
-      <rect width="124" height="32" rx="16" fill="#7CD3F5"/>
-      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#002A36">前往官网 ↗</text>
+      <rect width="124" height="32" rx="16" fill="#93CCFF"/>
+      <text x="62" y="20.2" text-anchor="middle" font-family="${FONT_SANS}" font-size="12.5" font-weight="700" fill="#072B4A">前往官网 ↗</text>
     </g>
   </g>
 

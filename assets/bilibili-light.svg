@@ -3,8 +3,8 @@
     <clipPath id="biliClip"><rect width="900" height="132" rx="26"/></clipPath>
     <clipPath id="biliAvatarClip"><circle cx="68" cy="66" r="38"/></clipPath>
     <linearGradient id="biliBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFE4EC"/>
-      <stop offset="100%" stop-color="#FFF6F0"/>
+      <stop offset="0%" stop-color="#FFE6F0"/>
+      <stop offset="100%" stop-color="#F6F9FF"/>
     </linearGradient>
   </defs>
 
@@ -13,36 +13,36 @@
 
     <!-- Avatar -->
     <image href="data:image/jpeg;base64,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" x="30" y="28" width="76" height="76" preserveAspectRatio="xMidYMid slice" clip-path="url(#biliAvatarClip)"/>
-    <circle cx="68" cy="66" r="38" fill="none" stroke="#A63A5C" stroke-width="2.5" opacity="0.6"/>
+    <circle cx="68" cy="66" r="38" fill="none" stroke="#C95B86" stroke-width="2.5" opacity="0.6"/>
 
     <!-- Profile Meta -->
-    <text x="124" y="42" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#A63A5C" letter-spacing="0.9">BILIBILI · 个人视频创作者 · UID 384049193</text>
-    <text x="124" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#201B12">kregonia</text>
-    <rect x="216" y="54" width="42" height="21" rx="7" fill="#A63A5C"/>
+    <text x="124" y="42" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#C95B86" letter-spacing="0.9">BILIBILI · 个人视频创作者 · UID 384049193</text>
+    <text x="124" y="72" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#181C26">kregonia</text>
+    <rect x="216" y="54" width="42" height="21" rx="7" fill="#C95B86"/>
     <text x="237" y="68.5" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FFFFFF">LV5</text>
-    <text x="124" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" fill="#504534">在镜头前聊聊代码与生活 · 分享开发折腾记录、工具实践与日常</text>
+    <text x="124" y="98" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#4F586B">在镜头前聊聊代码与生活 · 分享开发折腾记录、工具实践与日常</text>
 
     <!-- Live Metrics -->
     <g transform="translate(534, 34)">
-      <rect width="194" height="64" rx="18" fill="#FFFFFF" stroke="#D5C4AE" stroke-width="1"/>
-      <text x="36" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#201B12">46</text>
-      <text x="36" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" fill="#504534">粉丝</text>
+      <rect width="194" height="64" rx="18" fill="#FFFFFF" stroke="#D6DFEE" stroke-width="1"/>
+      <text x="36" y="34" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#181C26">46</text>
+      <text x="36" y="52" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#4F586B">粉丝</text>
 
-      <line x1="68" y1="16" x2="68" y2="48" stroke="#D5C4AE" stroke-width="1" opacity="0.6"/>
-      <text x="98" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#201B12">15</text>
-      <text x="98" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" fill="#504534">投稿</text>
+      <line x1="68" y1="16" x2="68" y2="48" stroke="#D6DFEE" stroke-width="1" opacity="0.6"/>
+      <text x="98" y="34" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#181C26">15</text>
+      <text x="98" y="52" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#4F586B">投稿</text>
 
-      <line x1="128" y1="16" x2="128" y2="48" stroke="#D5C4AE" stroke-width="1" opacity="0.6"/>
-      <text x="160" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#201B12">130</text>
-      <text x="160" y="52" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" fill="#504534">获赞</text>
+      <line x1="128" y1="16" x2="128" y2="48" stroke="#D6DFEE" stroke-width="1" opacity="0.6"/>
+      <text x="160" y="34" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#181C26">130</text>
+      <text x="160" y="52" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" fill="#4F586B">获赞</text>
     </g>
 
     <!-- CTA -->
     <g transform="translate(744, 47)">
-      <rect width="132" height="38" rx="19" fill="#A63A5C"/>
-      <text x="66" y="23.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">前往 B 站空间 ↗</text>
+      <rect width="132" height="38" rx="19" fill="#C95B86"/>
+      <text x="66" y="23.5" text-anchor="middle" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">前往 B 站空间 ↗</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="899" height="131" rx="26" fill="none" stroke="#D5C4AE" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="131" rx="26" fill="none" stroke="#D6DFEE" stroke-width="1"/>
 </svg>
