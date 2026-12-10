@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="192" viewBox="0 0 900 192" role="img" aria-label="技术栈 — 趁手的工具箱">
+  <defs>
+    <clipPath id="stackClip"><rect width="900" height="192" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#stackClip)">
+    <rect width="900" height="192" fill="#121318"/>
+    
+      <rect x="22" y="16" width="274" height="160" rx="20" fill="#1B1B21" stroke="#383946" stroke-width="1"/>
+      <text x="38" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E8E6EE">后端与分布式</text>
+      
+          <g transform="translate(36, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#00ADD8"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">Go</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Go</text>
+          </g>
+          <g transform="translate(162, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#244C5A"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">RPC</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">gRPC</text>
+          </g>
+          <g transform="translate(36, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#4285F4"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">PB</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Protobuf</text>
+          </g>
+          <g transform="translate(162, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#0F80CC"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">SQL</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">SQLite</text>
+          </g>
+          <g transform="translate(36, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#1D63ED"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">DK</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Docker</text>
+          </g>
+          <g transform="translate(162, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#455A64"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">LX</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Linux</text>
+          </g>
+      <rect x="312" y="16" width="274" height="160" rx="20" fill="#1B1B21" stroke="#383946" stroke-width="1"/>
+      <text x="328" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E8E6EE">系统与桌面工具</text>
+      
+          <g transform="translate(326, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#CE7E4B"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">RS</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Rust</text>
+          </g>
+          <g transform="translate(452, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#F7A41D"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">ZG</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Zig</text>
+          </g>
+          <g transform="translate(326, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#6D5BD0"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">NI</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Niri</text>
+          </g>
+          <g transform="translate(452, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#2E7D32"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">WL</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Wayland</text>
+          </g>
+          <g transform="translate(326, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#4EAA25"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">SH</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Shell</text>
+          </g>
+          <g transform="translate(452, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#6D4C41"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">MK</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Makefile</text>
+          </g>
+      <rect x="602" y="16" width="274" height="160" rx="20" fill="#1B1B21" stroke="#383946" stroke-width="1"/>
+      <text x="618" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E8E6EE">Web 与工程化</text>
+      
+          <g transform="translate(616, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#149ECA"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">RE</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">React</text>
+          </g>
+          <g transform="translate(742, 54)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#3178C6"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">TS</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">TypeScript</text>
+          </g>
+          <g transform="translate(616, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#D9A35B"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">BN</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Bun</text>
+          </g>
+          <g transform="translate(742, 93)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#8A63FF"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">VI</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Vite</text>
+          </g>
+          <g transform="translate(616, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#009639"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">NG</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">Nginx</text>
+          </g>
+          <g transform="translate(742, 132)">
+            <rect width="120" height="31" rx="10" fill="#0D0E13" stroke="#383946" stroke-width="0.9"/>
+            <rect x="5" y="5" width="21" height="21" rx="6" fill="#E2557F"/>
+            <text x="15.5" y="19" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">SR</text>
+            <text x="33" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#E8E6EE">SSR / SEO</text>
+          </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="191" rx="26" fill="none" stroke="#383946" stroke-width="1"/>
+</svg>
