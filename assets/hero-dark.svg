@@ -135,7 +135,7 @@
       <rect width="148" height="48" rx="24" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.1"/>
       <circle cx="24" cy="24" r="15" fill="#184734"/>
       <path d="M24 16.5l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7z" fill="#D4F5E5"/>
-      <text x="48" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#EEF2FA">47 Stars</text>
+      <text x="48" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#EEF2FA">48 Stars</text>
       <text x="48" y="36.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B4C0D6">babry · Rust</text>
     </g>
 
