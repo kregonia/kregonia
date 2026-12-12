@@ -25,7 +25,7 @@
 
     <g transform="translate(274, 18)">
       <rect width="68" height="24" rx="12" fill="rgba(147,204,255,0.16)" stroke="rgba(147,204,255,0.36)" stroke-width="1"/>
-      <text x="34" y="15.8" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#D8EEFF">v0.5.0</text>
+      <text x="34" y="15.8" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#D8EEFF">v0.6.3</text>
     </g>
     <g transform="translate(348, 18)">
       <rect width="68" height="24" rx="12" fill="rgba(134,229,188,0.16)" stroke="rgba(134,229,188,0.38)" stroke-width="1"/>

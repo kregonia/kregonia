@@ -29,18 +29,18 @@
     
     <g transform="translate(26, 100)">
       <rect width="390" height="36" rx="11" fill="#FFFFFF" stroke="#DCE4F2" stroke-width="1"/>
-      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">asciyer：用 Zig 打造支持 SVG、GIF 与…</text>
-      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-12-02</text>
+      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">AI 时代，新手程序员怎样才不只做一个启…</text>
+      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-12-11</text>
     </g>
     <g transform="translate(26, 144)">
       <rect width="390" height="36" rx="11" fill="#FFFFFF" stroke="#DCE4F2" stroke-width="1"/>
-      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">Babry：为 Linux Wayland 打造的懂边界…</text>
-      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-12-01</text>
+      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">asciyer：用 Zig 打造支持 SVG、GIF 与…</text>
+      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-12-02</text>
     </g>
     <g transform="translate(26, 188)">
       <rect width="390" height="36" rx="11" fill="#FFFFFF" stroke="#DCE4F2" stroke-width="1"/>
-      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">关于 rblog</text>
-      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-09-05</text>
+      <text x="14" y="22.5" font-family="'SF Pro Display', 'Plus Jakarta Sans', 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#181C26">Babry：为 Linux Wayland 打造的懂边界…</text>
+      <text x="376" y="22" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#4F586B">2026-12-01</text>
     </g>
 
     <!-- Bottom Footer + CTA -->
